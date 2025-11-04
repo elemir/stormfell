@@ -1,0 +1,11 @@
+- [x] Convert noise to tilemap with size 64x64
+- [ ] Use DAO render
+- [ ] Add camera support
+- [ ] Support basic tileset (only terrain without animation)
+- [ ] Add support animations and water foam
+- [ ] Spawn goblin on click
+- [ ] Select goblins
+- [ ] Sent goblins via Theta star
+- [ ] Support some flocking
+- [ ] Support queue
+- [ ] Support collistion detection
